@@ -5,7 +5,7 @@ End-to-end analysis of a 100k-row diabetes dataset using MySQL 8.0 and Power BI 
 
 An end-to-end clinical risk analysis of a 100,000-row diabetes dataset cleaned and aggregated in **MySQL 8.0** and visualized in **Power BI Desktop**.
 
-![Diabetes Cohort Dashboard](dashboard/dashboard_preview.png)
+Diabetes Cohort Dashboard
 
 ## Project Structure
 - `sql/` — MySQL setup, data cleaning, and summary aggregation scripts.
