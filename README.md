@@ -9,7 +9,7 @@ Diabetes Cohort Dashboard
 
 ## Project Structure
 - `sql/` — MySQL setup, data cleaning, and summary aggregation scripts.
-- `exports/` — Aggregated CSV outputs (`hba1c_summary`, `bmi_summary`, `smoking_status_summary`).
+- `exports/` — Aggregated CSV outputs (`HbA1c_summary`, `bmi_summary`, `smoking_status_summary`).
 - `dashboard/` — Power BI report (`.pbix`) and dashboard preview image.
 
 ## Key Findings
