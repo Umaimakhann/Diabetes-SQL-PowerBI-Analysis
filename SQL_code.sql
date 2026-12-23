@@ -310,9 +310,6 @@ GROUP BY smoking_history
 ORDER BY n_patients DESC;
 
 
-*.sql linguist-detectable=true
-*.sql linguist-language=SQL
-
 
 
 
